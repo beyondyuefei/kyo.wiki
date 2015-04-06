@@ -14,7 +14,7 @@
         <filter-class>com.ruijie.framework.kyo.filter.KyoSessionFilter</filter-class>
        </filter>
 
-   默认情况下，Kyo将从classPath跟目录下读取 kyo.properties配置文件，若自定义别的目录存放配置文件，可增加filter参数 config，参数值为配置文件的绝对路径，并且可配置多个，已第一个可用的配置文件为准.
+   Kyo将从classPath跟目录下读取 kyo.properties配置文件.
 
    注意：为保证kyo正常工作，必须将kyo过滤器配置在web.xml中过滤器列表的第一个。
 
