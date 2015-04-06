@@ -1,8 +1,11 @@
+(该框架已在原公司集群环境长期使用，以kyo命名，是因为我喜欢打拳皇游戏，主角名为kyo)
+
 1、框架说明
 
   为了解决Tomcat集群环境的session集中存储问题，同时为了保证业务服务的高可用，集群环境在session问题上采用kyo框架实现session会话对象的集中存储，如下图所示:
 
    ![](http://dl.iteye.com/upload/picture/pic/132827/7a4db74c-8386-3f17-9e39-56d9bb69d50b.png)
+
 2、框架的使用
 
 1) 配置Filter过滤器:
